@@ -1,0 +1,36 @@
+{
+  "name": "ExplainCalculus",
+  "version": "1.2.0",
+  "description": "Visual-first interactive calculus book for programmers, built on DocumentReader and animated SVG labs.",
+  "type": "luno-web-app",
+  "universalComments": true,
+  "mainClass": "ExplainCalculus",
+  "entrypoint": {
+    "file": "js/ExplainCalculus.js",
+    "class": "ExplainCalculus",
+    "method": "run"
+  },
+  "main": [
+    "js/Chapter01_Visuals.js",
+    "js/Chapter01_ZoomingIn.js",
+    "js/Chapter02_Visuals.js",
+    "js/Chapter02_VelocityCurve.js",
+    "js/ExplainCalculus.js"
+  ],
+  "library": [
+    "DomBasics.js",
+    "UITools.js",
+    "DocumentReader.js",
+    "DictationWidget.js",
+    "SidePanel.js",
+    "SupabaseCommentsAdapter.js",
+    "CadPlanDataRegistry.js",
+    "CadPlanItemNotes.js",
+    "CadPlanDocumentEditor.js",
+    "CadPlanAardvark.js"
+  ],
+  "styles": [
+    "css/basicsWithDialogBox.css",
+    "css/explainCalculus.css"
+  ]
+}
